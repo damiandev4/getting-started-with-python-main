@@ -68,7 +68,6 @@ How can I help you?
     else:
         print("\nNot a valid command.")
 
-
 with open("todo.json", "w") as write_todos, open(
     "birthdays.json", "w"
 ) as write_birthdays:
