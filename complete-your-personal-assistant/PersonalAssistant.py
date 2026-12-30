@@ -1,8 +1,9 @@
 class PersonalAssistant:
-    def __init__(self, todos, birthdays):
+    def __init__(self, todos, birthdays, contacts):
 
         self.todos = todos
         self.birthdays = birthdays
+        self.contacts = contacts 
 
     def get_contact(self, name):
       if name in self.contacts:
@@ -30,6 +31,9 @@ class PersonalAssistant:
     def get_birthdays(self):
       return self.birthdays
 
+    def get_contacts(self):
+      return self.contacts
+
     def get_birthday(self, name):
       if name in self.birthdays:
         return f"{name}'s birthday is on {self.birthdays[name]}."
@@ -49,4 +53,3 @@ class PersonalAssistant:
           return f"{name}'s birthday has been removed."
       else:
           return "Sorry, there is no recorded birthday for that person."
-
